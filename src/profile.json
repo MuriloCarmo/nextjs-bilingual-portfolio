@@ -1,0 +1,72 @@
+{
+  "name": "Alex Lima",
+  "email": "alex@example.com",
+  "url": "https://portfolio.example.com",
+  "skills": [
+    "React",
+    "TypeScript",
+    "Next.js"
+  ],
+  "pt": {
+    "role": "Desenvolvimento front-end",
+    "headline": "Interfaces para quem trabalha em movimento.",
+    "intro": "Desenho e desenvolvo ferramentas para equipes de campo. Meu foco é manter o trabalho fluindo mesmo quando a conexão cai.",
+    "projects": [
+      {
+        "title": "Caderno de campo",
+        "summary": "Um aplicativo para registrar inspeções em trilhas.",
+        "problem": "O sinal desaparecia antes do fim do percurso.",
+        "role": "Desenhei o fluxo de coleta e implementei a interface.",
+        "solution": "Cada registro fica no aparelho até o servidor confirmar o recebimento.",
+        "impact": "A equipe pode fechar o aplicativo e retomar a coleta no mesmo ponto.",
+        "tags": [
+          "IndexedDB",
+          "React"
+        ]
+      },
+      {
+        "title": "Mapa de turnos",
+        "summary": "Uma agenda compartilhada para organizar as visitas da semana.",
+        "problem": "Duas equipes podiam reservar a mesma rota.",
+        "role": "Criei o calendário e os estados de conflito.",
+        "solution": "A agenda verifica a disponibilidade ao salvar e oferece os horários livres.",
+        "impact": "O responsável consegue reagendar sem preencher a ficha de novo.",
+        "tags": [
+          "TypeScript",
+          "Next.js"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "role": "Front-end developer",
+    "headline": "Interfaces for people on the move.",
+    "intro": "I design and build tools for field teams. I focus on keeping work moving when the connection drops.",
+    "projects": [
+      {
+        "title": "Field notebook",
+        "summary": "An app for recording trail inspections.",
+        "problem": "Teams lost signal before reaching the end of a trail.",
+        "role": "I designed the data entry flow and built the interface.",
+        "solution": "The device keeps each entry until the server confirms receipt.",
+        "impact": "Inspectors can close the app and pick up where they left off.",
+        "tags": [
+          "IndexedDB",
+          "React"
+        ]
+      },
+      {
+        "title": "Shift map",
+        "summary": "A shared calendar for planning weekly visits.",
+        "problem": "Two teams could book the same route.",
+        "role": "I built the calendar and designed the conflict states.",
+        "solution": "The calendar checks availability on save and suggests open slots.",
+        "impact": "Coordinators can reschedule without filling out the form again.",
+        "tags": [
+          "TypeScript",
+          "Next.js"
+        ]
+      }
+    ]
+  }
+}
